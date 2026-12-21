@@ -1,0 +1,22 @@
+{
+  "tables": [
+    {"catalog": "demo", "schema": "crm", "table": "customers", "columns": [
+      {"name": "customer_id", "data_type": "int", "nullable": false},
+      {"name": "first_name", "data_type": "string"},
+      {"name": "last_name", "data_type": "string"},
+      {"name": "email", "data_type": "string"},
+      {"name": "contact_value", "data_type": "string", "comment": "primary contact channel value"},
+      {"name": "segment", "data_type": "string"},
+      {"name": "lifetime_value", "data_type": "decimal(10,2)"},
+      {"name": "legacy_score", "data_type": "double"}
+    ]},
+    {"catalog": "demo", "schema": "payments", "table": "transactions", "columns": [
+      {"name": "txn_id", "data_type": "bigint", "nullable": false},
+      {"name": "customer_id", "data_type": "int"},
+      {"name": "card_number", "data_type": "string"},
+      {"name": "amount", "data_type": "decimal(12,2)"},
+      {"name": "device_ip", "data_type": "string"},
+      {"name": "txn_ts", "data_type": "timestamp"}
+    ]}
+  ]
+}

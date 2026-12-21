@@ -1,0 +1,30 @@
+{
+  "tables": [
+    {"catalog": "demo", "schema": "crm", "table": "customers", "columns": [
+      {"name": "customer_id", "data_type": "bigint", "nullable": false},
+      {"name": "first_name", "data_type": "string"},
+      {"name": "last_name", "data_type": "string"},
+      {"name": "email", "data_type": "string", "nullable": false},
+      {"name": "contact_value", "data_type": "string", "comment": "primary contact channel value"},
+      {"name": "segment", "data_type": "string"},
+      {"name": "lifetime_value", "data_type": "decimal(8,2)"},
+      {"name": "date_of_birth", "data_type": "date"},
+      {"name": "msisdn", "data_type": "string"}
+    ]},
+    {"catalog": "demo", "schema": "payments", "table": "transactions", "columns": [
+      {"name": "txn_id", "data_type": "bigint", "nullable": false},
+      {"name": "customer_id", "data_type": "bigint"},
+      {"name": "card_number", "data_type": "string"},
+      {"name": "amount", "data_type": "decimal(14,2)"},
+      {"name": "device_ip", "data_type": "string"},
+      {"name": "txn_ts", "data_type": "timestamp"},
+      {"name": "merchant_iban", "data_type": "string"}
+    ]},
+    {"catalog": "demo", "schema": "support", "table": "tickets", "columns": [
+      {"name": "ticket_id", "data_type": "bigint", "nullable": false},
+      {"name": "account_holder", "data_type": "string", "comment": "name of the account holder raising the ticket"},
+      {"name": "notes", "data_type": "string"},
+      {"name": "email_opt_in", "data_type": "boolean"}
+    ]}
+  ]
+}

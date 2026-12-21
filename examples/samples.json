@@ -1,0 +1,18 @@
+{
+  "demo.crm.customers": {
+    "first_name": ["Aisha", "Rahul", "Elena", "Omar", "Li"],
+    "email": ["aisha.k@example.com", "r.menon@example.org", "elena@example.net", "omar_92@example.com", "li.w@example.com"],
+    "contact_value": ["+971 50 123 4567", "+44 20 7946 0958", "+1 202-555-0143", "+971 55 765 4321", "+91 98765 43210"],
+    "segment": ["gold", "silver", "gold", "bronze", "silver"],
+    "msisdn": ["971501234567", "971557654321", "971521112233", "971561239876", "971509998877"]
+  },
+  "demo.payments.transactions": {
+    "card_number": ["4111111111111111", "5500005555555559", "4012888888881881", "378282246310005", "6011111111111117"],
+    "device_ip": ["10.0.0.12", "192.168.1.40", "172.16.4.2", "10.20.30.40", "8.8.4.4"],
+    "merchant_iban": ["AE070331234567890123456", "GB82WEST12345698765432", "DE89370400440532013000", "AE460090000000123456789", "FR1420041010050500013M02606"]
+  },
+  "demo.support.tickets": {
+    "account_holder": ["Fatima Al Mansoori", "John Smith", "Priya Nair", "Carlos Diaz", "Mei Chen"],
+    "notes": ["card declined twice", "requested statement", "app login issue", "dispute raised", "address update"]
+  }
+}
